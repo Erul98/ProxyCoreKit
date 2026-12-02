@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'ProxyCoreKit'
-  s.version          = '3.1.2'
+  s.version          = '3.1.3'
   s.summary          = 'Zero-cert iOS network debugging SDK with Shake Inspector and Map Local Sync.'
   s.description      = <<-DESC
     ProxyCoreKit intercepts URLSession traffic in Debug builds without requiring a Root CA or bypassing SSL pinning,
