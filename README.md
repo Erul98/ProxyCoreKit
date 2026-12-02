@@ -1,4 +1,4 @@
-# ProxyCoreKit (XCFramework v3.1.0)
+# ProxyCoreKit (XCFramework v3.1.1)
 
 Zero-cert iOS network debugging SDK for **ProxyCore Hybrid v3.1** (supports iOS 15+, Swift 6, iOS Device `arm64` + iOS Simulator `arm64`/`x86_64`).
 
@@ -9,7 +9,7 @@ Zero-cert iOS network debugging SDK for **ProxyCore Hybrid v3.1** (supports iOS 
 Add to your `Podfile`:
 
 ```ruby
-pod 'ProxyCoreKit', :git => 'https://github.com/Erul98/ProxyCoreKit.git', :tag => '3.1.0', :configurations => ['Debug']
+pod 'ProxyCoreKit', :git => 'https://github.com/Erul98/ProxyCoreKit.git', :tag => '3.1.1', :configurations => ['Debug']
 ```
 
 Then run:
