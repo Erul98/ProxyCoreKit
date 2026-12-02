@@ -1,0 +1,10 @@
+framework module ProxyCoreKit {
+  umbrella header "ProxyCoreKit.h"
+  export *
+
+  module * { export * }
+}
+
+module ProxyCoreKit.Swift {
+  header "ProxyCoreKit-Swift.h"
+}

@@ -1,0 +1,196 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.3.1 (swiftlang-6.3.1.1.2 clang-2100.0.123.102)
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name ProxyCoreKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.1
+import Foundation
+import Network
+@_exported import ProxyCoreKit
+import Swift
+import SwiftUI
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public enum ProxyCoreEventType : Swift.String, Swift.Codable, Swift.Sendable {
+  case deviceHello
+  case flowCaptured
+  case handoffFocus
+  case syncRules
+  case heartbeat
+  case ack
+  case aliasRulesSync
+  public init?(rawValue: Swift.String)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public struct DeviceInfo : Swift.Codable, Swift.Sendable, Swift.Equatable {
+  public let id: Swift.String
+  public let name: Swift.String
+  public let platform: Swift.String
+  public let osVersion: Swift.String
+  public let appName: Swift.String
+  public let appVersion: Swift.String
+  public let connectedAt: Swift.Int64
+  public init(id: Swift.String, name: Swift.String, platform: Swift.String = "ios", osVersion: Swift.String, appName: Swift.String, appVersion: Swift.String, connectedAt: Swift.Int64)
+  public static func == (a: ProxyCoreKit.DeviceInfo, b: ProxyCoreKit.DeviceInfo) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct FlowPayload : Swift.Codable, Swift.Sendable, Swift.Equatable {
+  public let headers: [Swift.String : Swift.String]
+  public let body: Swift.String
+  public let contentType: Swift.String
+  public let sizeBytes: Swift.Int
+  public init(headers: [Swift.String : Swift.String], body: Swift.String, contentType: Swift.String, sizeBytes: Swift.Int)
+  public static func == (a: ProxyCoreKit.FlowPayload, b: ProxyCoreKit.FlowPayload) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct TrafficFlow : Swift.Codable, Swift.Sendable, Swift.Identifiable, Swift.Equatable {
+  public let id: Swift.String
+  public let source: Swift.String
+  public let device: ProxyCoreKit.DeviceInfo?
+  public let timestamp: Swift.Int64
+  public let method: Swift.String
+  public let url: Swift.String
+  public let host: Swift.String
+  public let path: Swift.String
+  public let status: Swift.Int
+  public let durationMs: Swift.Int64
+  public let request: ProxyCoreKit.FlowPayload
+  public let response: ProxyCoreKit.FlowPayload
+  public let isMocked: Swift.Bool
+  public let mockRuleId: Swift.String?
+  public init(id: Swift.String = UUID().uuidString, source: Swift.String = "ios-sdk", device: ProxyCoreKit.DeviceInfo?, timestamp: Swift.Int64, method: Swift.String, url: Swift.String, host: Swift.String, path: Swift.String, status: Swift.Int, durationMs: Swift.Int64, request: ProxyCoreKit.FlowPayload, response: ProxyCoreKit.FlowPayload, isMocked: Swift.Bool = false, mockRuleId: Swift.String? = nil)
+  public func formatJiraMarkdown() -> Swift.String
+  public static func == (a: ProxyCoreKit.TrafficFlow, b: ProxyCoreKit.TrafficFlow) -> Swift.Bool
+  public typealias ID = Swift.String
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct MapLocalRule : Swift.Codable, Swift.Sendable, Swift.Identifiable, Swift.Equatable {
+  public let id: Swift.String
+  public let name: Swift.String
+  public let enabled: Swift.Bool
+  public let method: Swift.String
+  public let urlPattern: Swift.String
+  public let statusCode: Swift.Int
+  public let responseHeaders: [Swift.String : Swift.String]
+  public let responseBody: Swift.String
+  public let delayMs: Swift.Int
+  public init(id: Swift.String, name: Swift.String, enabled: Swift.Bool, method: Swift.String = "ANY", urlPattern: Swift.String, statusCode: Swift.Int, responseHeaders: [Swift.String : Swift.String], responseBody: Swift.String, delayMs: Swift.Int = 0)
+  public func matches(method requestMethod: Swift.String, url rawURL: Swift.String) -> Swift.Bool
+  public static func == (a: ProxyCoreKit.MapLocalRule, b: ProxyCoreKit.MapLocalRule) -> Swift.Bool
+  public typealias ID = Swift.String
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct RulesSyncPayload : Swift.Codable, Swift.Sendable {
+  public let rules: [ProxyCoreKit.MapLocalRule]
+  public init(rules: [ProxyCoreKit.MapLocalRule])
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct HeartbeatPayload : Swift.Codable, Swift.Sendable {
+  public let deviceId: Swift.String
+  public init(deviceId: Swift.String)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct WSEnvelope<Payload> : Swift.Codable, Swift.Sendable where Payload : Swift.Decodable, Payload : Swift.Encodable, Payload : Swift.Sendable {
+  public let type: Swift.String
+  public let timestamp: Swift.Int64
+  public let payload: Payload
+  public init(type: Swift.String, timestamp: Swift.Int64 = Int64(Date().timeIntervalSince1970 * 1000), payload: Payload)
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public typealias WSMessage<Payload> = ProxyCoreKit.WSEnvelope<Payload> where Payload : Swift.Decodable, Payload : Swift.Encodable, Payload : Swift.Sendable
+public enum BodySanitizer : Swift.Sendable {
+  public static let maxBodyBytes: Swift.Int
+  public static func sanitize(data: Foundation.Data, contentType: Swift.String) -> Swift.String
+}
+@_hasMissingDesignatedInitializers final public class ProxyCore : @unchecked Swift.Sendable {
+  public static let shared: ProxyCoreKit.ProxyCore
+  public static func start(appName: Swift.String, appVersion: Swift.String? = nil, enableShakeInspector: Swift.Bool = true)
+  public static func configure(sessionConfiguration: Foundation.URLSessionConfiguration)
+  public static func connectManually(wsURL: Foundation.URL)
+  public static func stop()
+  final public var deviceInfo: ProxyCoreKit.DeviceInfo {
+    get
+  }
+  final public var deviceId: Swift.String {
+    get
+  }
+  final public var capturedFlows: [ProxyCoreKit.TrafficFlow] {
+    get
+  }
+  final public var activeRules: [ProxyCoreKit.MapLocalRule] {
+    get
+  }
+  final public var connectionStatus: Swift.String {
+    get
+  }
+  final public func start(appName: Swift.String? = nil, appVersion: Swift.String? = nil, enableShakeInspector: Swift.Bool = true)
+  final public func stop()
+  final public func configure(sessionConfiguration: Foundation.URLSessionConfiguration)
+  final public func connectManually(wsURL: Foundation.URL)
+  final public func connectManually(urlString: Swift.String)
+  final public func recordFlow(_ flow: ProxyCoreKit.TrafficFlow)
+  final public func sendFlowToDesktop(_ flow: ProxyCoreKit.TrafficFlow)
+  final public func clearLocalFlows()
+  final public func replaceRules(_ newRules: [ProxyCoreKit.MapLocalRule])
+  final public func matchRule(method: Swift.String, url: Swift.String) -> ProxyCoreKit.MapLocalRule?
+  @discardableResult
+  final public func addFlowObserver(_ observer: @escaping @Sendable ([ProxyCoreKit.TrafficFlow]) -> Swift.Void) -> Foundation.UUID
+  final public func removeFlowObserver(_ token: Foundation.UUID)
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers final public class ProxyCoreURLProtocol : Foundation.URLProtocol, @unchecked Swift.Sendable {
+  @objc override final public class func canInit(with request: Foundation.URLRequest) -> Swift.Bool
+  @objc override final public class func canonicalRequest(for request: Foundation.URLRequest) -> Foundation.URLRequest
+  @objc override final public func startLoading()
+  @objc override final public func stopLoading()
+  @objc override dynamic public init(request: Foundation.URLRequest, cachedResponse: Foundation.CachedURLResponse?, client: (any Foundation.URLProtocolClient)?)
+  @objc deinit
+}
+final public class DesktopDiscovery : @unchecked Swift.Sendable {
+  public static let serviceType: Swift.String
+  public static let defaultWSPort: Swift.UInt16
+  public init(onHubDiscovered: @escaping @Sendable (Foundation.URL) -> Swift.Void)
+  final public func start()
+  final public func connectManually(wsURL: Foundation.URL)
+  final public func stop()
+  @objc deinit
+}
+final public class WebSocketClient : @unchecked Swift.Sendable {
+  final public var statusDescription: Swift.String {
+    get
+  }
+  public init(deviceProvider: @escaping @Sendable () -> ProxyCoreKit.DeviceInfo, onRulesReceived: @escaping @Sendable ([ProxyCoreKit.MapLocalRule]) -> Swift.Void)
+  final public func connect(to url: Foundation.URL)
+  final public func disconnect()
+  final public func sendFlow(_ flow: ProxyCoreKit.TrafficFlow)
+  final public func sendHandoff(_ flow: ProxyCoreKit.TrafficFlow)
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class ShakeDetector {
+  @_Concurrency.MainActor public static let shared: ProxyCoreKit.ShakeDetector
+  @_Concurrency.MainActor final public func install()
+  @_Concurrency.MainActor final public func presentInspector()
+  @objc deinit
+}
+@_Concurrency.MainActor public struct InspectorSheetView : SwiftUICore.View {
+  @_Concurrency.MainActor public init()
+  @_Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s12ProxyCoreKit18InspectorSheetViewV4bodyQrvp", 0) __
+}
+extension ProxyCoreKit.ProxyCoreEventType : Swift.Equatable {}
+extension ProxyCoreKit.ProxyCoreEventType : Swift.Hashable {}
+extension ProxyCoreKit.ProxyCoreEventType : Swift.RawRepresentable {}
+extension ProxyCoreKit.ShakeDetector : Swift.Sendable {}
+extension ProxyCoreKit.InspectorSheetView : Swift.Sendable {}
