@@ -2,6 +2,7 @@
 // swift-compiler-version: Apple Swift version 6.3.1 (swiftlang-6.3.1.1.2 clang-2100.0.123.102)
 // swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name ProxyCoreKit
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.1
+import AVFoundation
 import Foundation
 import Network
 @_exported import ProxyCoreKit
@@ -64,6 +65,10 @@ public struct TrafficFlow : Swift.Codable, Swift.Sendable, Swift.Identifiable, S
   public let isMocked: Swift.Bool
   public let mockRuleId: Swift.String?
   public init(id: Swift.String = UUID().uuidString, source: Swift.String = "ios-sdk", device: ProxyCoreKit.DeviceInfo?, timestamp: Swift.Int64, method: Swift.String, url: Swift.String, host: Swift.String, path: Swift.String, status: Swift.Int, durationMs: Swift.Int64, request: ProxyCoreKit.FlowPayload, response: ProxyCoreKit.FlowPayload, isMocked: Swift.Bool = false, mockRuleId: Swift.String? = nil)
+  public var queryParameters: [(name: Swift.String, value: Swift.String)] {
+    get
+  }
+  public func formatCURL() -> Swift.String
   public func formatJiraMarkdown() -> Swift.String
   public static func == (a: ProxyCoreKit.TrafficFlow, b: ProxyCoreKit.TrafficFlow) -> Swift.Bool
   public typealias ID = Swift.String
@@ -117,7 +122,12 @@ public enum BodySanitizer : Swift.Sendable {
   public static func start(appName: Swift.String, appVersion: Swift.String? = nil, enableShakeInspector: Swift.Bool = true)
   public static func configure(sessionConfiguration: Foundation.URLSessionConfiguration)
   public static func connectManually(wsURL: Foundation.URL)
+  public static func connectManually(urlString: Swift.String)
+  @discardableResult
+  public static func connectToHub(rawInput: Swift.String) -> Foundation.URL?
+  public static func resetToAutoDiscovery()
   public static func stop()
+  public static func normalizeWebSocketURL(_ raw: Swift.String) -> Foundation.URL?
   final public var deviceInfo: ProxyCoreKit.DeviceInfo {
     get
   }
@@ -130,12 +140,21 @@ public enum BodySanitizer : Swift.Sendable {
   final public var activeRules: [ProxyCoreKit.MapLocalRule] {
     get
   }
+  final public var savedManualURLString: Swift.String? {
+    get
+  }
+  final public var isUsingManualHub: Swift.Bool {
+    get
+  }
   final public var connectionStatus: Swift.String {
     get
   }
   final public func start(appName: Swift.String? = nil, appVersion: Swift.String? = nil, enableShakeInspector: Swift.Bool = true)
   final public func stop()
   final public func configure(sessionConfiguration: Foundation.URLSessionConfiguration)
+  @discardableResult
+  final public func connectToHub(rawInput: Swift.String) -> Foundation.URL?
+  final public func resetToAutoDiscovery()
   final public func connectManually(wsURL: Foundation.URL)
   final public func connectManually(urlString: Swift.String)
   final public func recordFlow(_ flow: ProxyCoreKit.TrafficFlow)
@@ -146,6 +165,9 @@ public enum BodySanitizer : Swift.Sendable {
   @discardableResult
   final public func addFlowObserver(_ observer: @escaping @Sendable ([ProxyCoreKit.TrafficFlow]) -> Swift.Void) -> Foundation.UUID
   final public func removeFlowObserver(_ token: Foundation.UUID)
+  @discardableResult
+  final public func addStatusObserver(_ observer: @escaping @Sendable (Swift.String) -> Swift.Void) -> Foundation.UUID
+  final public func removeStatusObserver(_ token: Foundation.UUID)
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers final public class ProxyCoreURLProtocol : Foundation.URLProtocol, @unchecked Swift.Sendable {
@@ -169,12 +191,13 @@ final public class WebSocketClient : @unchecked Swift.Sendable {
   final public var statusDescription: Swift.String {
     get
   }
-  public init(deviceProvider: @escaping @Sendable () -> ProxyCoreKit.DeviceInfo, onRulesReceived: @escaping @Sendable ([ProxyCoreKit.MapLocalRule]) -> Swift.Void)
+  public init(deviceProvider: @escaping @Sendable () -> ProxyCoreKit.DeviceInfo, onRulesReceived: @escaping @Sendable ([ProxyCoreKit.MapLocalRule]) -> Swift.Void, onStatusChanged: (@Sendable (Swift.String) -> Swift.Void)? = nil)
+  @objc deinit
   final public func connect(to url: Foundation.URL)
   final public func disconnect()
+  final public func resetToSearching()
   final public func sendFlow(_ flow: ProxyCoreKit.TrafficFlow)
   final public func sendHandoff(_ flow: ProxyCoreKit.TrafficFlow)
-  @objc deinit
 }
 @_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class ShakeDetector {
   @_Concurrency.MainActor public static let shared: ProxyCoreKit.ShakeDetector
@@ -189,8 +212,31 @@ final public class WebSocketClient : @unchecked Swift.Sendable {
   }
   public typealias Body = @_opaqueReturnTypeOf("$s12ProxyCoreKit18InspectorSheetViewV4bodyQrvp", 0) __
 }
+@_Concurrency.MainActor public enum QRScannerAvailability {
+  @_Concurrency.MainActor public static var hasCameraUsageDescription: Swift.Bool {
+    get
+  }
+  @_Concurrency.MainActor public static var hasCameraDevice: Swift.Bool {
+    get
+  }
+  @_Concurrency.MainActor public static var canScan: Swift.Bool {
+    get
+  }
+  @_Concurrency.MainActor public static var unavailableReason: Swift.String? {
+    get
+  }
+}
+@_Concurrency.MainActor public struct QRScannerSheetView : SwiftUICore.View {
+  @_Concurrency.MainActor public init(onScanned: @escaping @_Concurrency.MainActor @Sendable (Foundation.URL) -> Swift.Void)
+  @_Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s12ProxyCoreKit18QRScannerSheetViewV4bodyQrvp", 0) __
+}
 extension ProxyCoreKit.ProxyCoreEventType : Swift.Equatable {}
 extension ProxyCoreKit.ProxyCoreEventType : Swift.Hashable {}
 extension ProxyCoreKit.ProxyCoreEventType : Swift.RawRepresentable {}
 extension ProxyCoreKit.ShakeDetector : Swift.Sendable {}
 extension ProxyCoreKit.InspectorSheetView : Swift.Sendable {}
+extension ProxyCoreKit.QRScannerAvailability : Swift.Sendable {}
+extension ProxyCoreKit.QRScannerSheetView : Swift.Sendable {}

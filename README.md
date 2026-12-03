@@ -1,6 +1,6 @@
-# ProxyCoreKit (XCFramework v3.1.3)
+# ProxyCoreKit (XCFramework v3.2.0)
 
-Zero-cert iOS network debugging SDK for **ProxyCore Hybrid v3.1** (supports iOS 15+, Swift 6, iOS Device `arm64` + iOS Simulator `arm64`/`x86_64`).
+Zero-cert iOS network debugging SDK for **ProxyCore Hybrid v3.2** (supports iOS 15+, Swift 6, iOS Device `arm64` + iOS Simulator `arm64`/`x86_64`).
 
 ## Installation
 
@@ -9,7 +9,7 @@ Zero-cert iOS network debugging SDK for **ProxyCore Hybrid v3.1** (supports iOS 
 Add to your `Podfile`:
 
 ```ruby
-pod 'ProxyCoreKit', :git => 'https://github.com/Erul98/ProxyCoreKit.git', :tag => '3.1.3', :configurations => ['Debug']
+pod 'ProxyCoreKit', :git => 'https://github.com/Erul98/ProxyCoreKit.git', :tag => '3.2.0', :configurations => ['Debug']
 ```
 
 Then run:
@@ -50,6 +50,6 @@ ProxyCore.configure(sessionConfiguration: config)
 ## Features
 
 - **Zero-Cert Capture**: Intercepts `URLSession` requests in-process via `ProxyCoreURLProtocol` without installing a Root CA or disabling SSL pinning.
-- **Shake-to-Open Inspector**: Shake the iPhone (or press `⌘⌃Z` in Simulator) to inspect the last 200 requests, copy Jira Markdown bug reports, or **Send to Desktop**.
+- **Shake-to-Open Inspector**: Shake the iPhone (or press `⌘⌃Z` in Simulator) to inspect the last 200 requests (including Request/Response Headers and **Copy cURL**), copy Jira Markdown bug reports, or **Send to Desktop**.
 - **Map Local Sync**: Mock API rules created on ProxyCore Desktop Hub sync in real time over WebSocket (`/ws/sdk-ingest`) and execute directly in RAM.
-- **QR / Manual Fallback**: Connect manually via `ProxyCore.connectManually(wsURL:)` if corporate Wi-Fi blocks Bonjour mDNS (`_proxycore._tcp`).
+- **QR Scanner & Manual Fallback**: Scan the ProxyCore Desktop Hub QR code directly from the Inspector (requires `NSCameraUsageDescription` in host `Info.plist`) or connect manually via `ProxyCore.connectManually(wsURL:)` if corporate Wi-Fi blocks Bonjour mDNS (`_proxycore._tcp`).
