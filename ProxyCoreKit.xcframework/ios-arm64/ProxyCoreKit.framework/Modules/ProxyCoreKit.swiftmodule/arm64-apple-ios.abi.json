@@ -6244,6 +6244,13 @@
       },
       {
         "kind": "Import",
+        "name": "CoreFoundation",
+        "printedName": "CoreFoundation",
+        "declKind": "Import",
+        "moduleName": "ProxyCoreKit"
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -7118,182 +7125,280 @@
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 403,
+      "offset": 286,
+      "length": 5,
+      "value": "\"All\""
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "StringLiteral",
+      "offset": 310,
+      "length": 8,
+      "value": "\"Errors\""
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "StringLiteral",
+      "offset": 337,
+      "length": 8,
+      "value": "\"Mocked\""
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "StringLiteral",
+      "offset": 361,
+      "length": 5,
+      "value": "\"GET\""
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "StringLiteral",
+      "offset": 383,
+      "length": 6,
+      "value": "\"POST\""
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "StringLiteral",
+      "offset": 1058,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 449,
+      "offset": 1166,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 891,
+      "offset": 1470,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 949,
+      "offset": 1524,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1821,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1879,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 999,
+      "offset": 1929,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 10737,
+      "offset": 22898,
       "length": 10,
       "value": "\"Overview\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 10767,
+      "offset": 22928,
       "length": 9,
       "value": "\"Request\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 10797,
+      "offset": 22958,
       "length": 10,
       "value": "\"Response\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 11068,
+      "offset": 23210,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 11118,
+      "offset": 23260,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 11168,
+      "offset": 23310,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 15285,
+      "offset": 28142,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "Array",
+      "offset": 36796,
+      "length": 124,
+      "value": "[\"authorization\", \"cookie\", \"set-cookie\", \"x-api-key\", \"proxy-authorization\"]"
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 22821,
+      "offset": 37059,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 22861,
+      "offset": 37105,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 37146,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 27438,
+      "offset": 44534,
       "length": 8,
       "value": "\"Pretty\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 27462,
+      "offset": 44558,
       "length": 5,
       "value": "\"Raw\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 44691,
+      "length": 7,
+      "value": "100000"
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 27756,
+      "offset": 44902,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 44946,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 31055,
+      "offset": 51197,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 32834,
+      "offset": 53892,
       "length": 13,
       "value": "\"en_US_POSIX\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 32873,
+      "offset": 53931,
       "length": 25,
       "value": "\"yyyy-MM-dd HH:mm:ss.SSS\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 7784,
-      "length": 3,
-      "value": "240"
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "StringLiteral",
+      "offset": 54117,
+      "length": 13,
+      "value": "\"en_US_POSIX\""
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "kind": "StringLiteral",
+      "offset": 54156,
+      "length": 10,
+      "value": "\"HH:mm:ss\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 7828,
+      "offset": 12326,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 10725,
+      "offset": 15098,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 15324,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "StringLiteral",
-      "offset": 13457,
+      "offset": 18806,
       "length": 26,
       "value": "\"com.proxycore.qr.session\""
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 13639,
+      "offset": 19150,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 13673,
+      "offset": 19184,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 19225,
       "length": 5,
       "value": "false"
     }
