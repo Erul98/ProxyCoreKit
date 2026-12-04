@@ -1,9 +1,9 @@
 Pod::Spec.new do |s|
   s.name             = 'ProxyCoreKit'
-  s.version          = '3.2.1'
+  s.version          = '3.3.0'
   s.summary          = 'Zero-cert iOS network debugging SDK with Shake Inspector and Map Local Sync.'
   s.description      = <<-DESC
-    ProxyCoreKit intercepts URLSession traffic in Debug builds without requiring a Root CA or bypassing SSL pinning,
+    ProxyCoreKit intercepts URLSession traffic once started at runtime, without requiring a Root CA or bypassing SSL pinning,
     automatically discovers the ProxyCore Desktop Hub over mDNS/Bonjour (with manual WebSocket fallback),
     provides an in-app Shake Inspector, and supports real-time Map Local mocking synced from Desktop.
   DESC
@@ -17,5 +17,5 @@ Pod::Spec.new do |s|
   s.swift_version         = '6.0'
 
   s.vendored_frameworks = 'ProxyCoreKit.xcframework'
-  s.frameworks          = 'AVFoundation', 'Foundation', 'Network', 'SwiftUI', 'UIKit'
+  s.frameworks          = 'AVFoundation', 'CryptoKit', 'Foundation', 'Network', 'SwiftUI', 'UIKit'
 end

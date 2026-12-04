@@ -240,6 +240,80 @@
           },
           {
             "kind": "Var",
+            "name": "authChallenge",
+            "printedName": "authChallenge",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ProxyCoreKit.ProxyCoreEventType.Type) -> ProxyCoreKit.ProxyCoreEventType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProxyCoreEventType",
+                    "printedName": "ProxyCoreKit.ProxyCoreEventType",
+                    "usr": "s:12ProxyCoreKit0aB9EventTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ProxyCoreKit.ProxyCoreEventType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProxyCoreEventType",
+                        "printedName": "ProxyCoreKit.ProxyCoreEventType",
+                        "usr": "s:12ProxyCoreKit0aB9EventTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ProxyCoreKit0aB9EventTypeO13authChallengeyA2CmF",
+            "mangledName": "$s12ProxyCoreKit0aB9EventTypeO13authChallengeyA2CmF",
+            "moduleName": "ProxyCoreKit"
+          },
+          {
+            "kind": "Var",
+            "name": "authResponse",
+            "printedName": "authResponse",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ProxyCoreKit.ProxyCoreEventType.Type) -> ProxyCoreKit.ProxyCoreEventType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProxyCoreEventType",
+                    "printedName": "ProxyCoreKit.ProxyCoreEventType",
+                    "usr": "s:12ProxyCoreKit0aB9EventTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ProxyCoreKit.ProxyCoreEventType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProxyCoreEventType",
+                        "printedName": "ProxyCoreKit.ProxyCoreEventType",
+                        "usr": "s:12ProxyCoreKit0aB9EventTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ProxyCoreKit0aB9EventTypeO12authResponseyA2CmF",
+            "mangledName": "$s12ProxyCoreKit0aB9EventTypeO12authResponseyA2CmF",
+            "moduleName": "ProxyCoreKit"
+          },
+          {
+            "kind": "Var",
             "name": "aliasRulesSync",
             "printedName": "aliasRulesSync",
             "children": [
@@ -376,6 +450,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -423,13 +504,475 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AuthChallengePayload",
+        "printedName": "AuthChallengePayload",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "hubNonce",
+            "printedName": "hubNonce",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit20AuthChallengePayloadV8hubNonceSSvp",
+            "mangledName": "$s12ProxyCoreKit20AuthChallengePayloadV8hubNonceSSvp",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit20AuthChallengePayloadV8hubNonceSSvg",
+                "mangledName": "$s12ProxyCoreKit20AuthChallengePayloadV8hubNonceSSvg",
+                "moduleName": "ProxyCoreKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hubProof",
+            "printedName": "hubProof",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit20AuthChallengePayloadV8hubProofSSvp",
+            "mangledName": "$s12ProxyCoreKit20AuthChallengePayloadV8hubProofSSvp",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit20AuthChallengePayloadV8hubProofSSvg",
+                "mangledName": "$s12ProxyCoreKit20AuthChallengePayloadV8hubProofSSvg",
+                "moduleName": "ProxyCoreKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(hubNonce:hubProof:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AuthChallengePayload",
+                "printedName": "ProxyCoreKit.AuthChallengePayload",
+                "usr": "s:12ProxyCoreKit20AuthChallengePayloadV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ProxyCoreKit20AuthChallengePayloadV8hubNonce0G5ProofACSS_SStcfc",
+            "mangledName": "$s12ProxyCoreKit20AuthChallengePayloadV8hubNonce0G5ProofACSS_SStcfc",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AuthChallengePayload",
+                "printedName": "ProxyCoreKit.AuthChallengePayload",
+                "usr": "s:12ProxyCoreKit20AuthChallengePayloadV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ProxyCoreKit20AuthChallengePayloadV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s12ProxyCoreKit20AuthChallengePayloadV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "ProxyCoreKit",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ProxyCoreKit20AuthChallengePayloadV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s12ProxyCoreKit20AuthChallengePayloadV6encode2toys7Encoder_p_tKF",
+            "moduleName": "ProxyCoreKit",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AuthChallengePayload",
+                "printedName": "ProxyCoreKit.AuthChallengePayload",
+                "usr": "s:12ProxyCoreKit20AuthChallengePayloadV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AuthChallengePayload",
+                "printedName": "ProxyCoreKit.AuthChallengePayload",
+                "usr": "s:12ProxyCoreKit20AuthChallengePayloadV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ProxyCoreKit20AuthChallengePayloadV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s12ProxyCoreKit20AuthChallengePayloadV2eeoiySbAC_ACtFZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12ProxyCoreKit20AuthChallengePayloadV",
+        "mangledName": "$s12ProxyCoreKit20AuthChallengePayloadV",
+        "moduleName": "ProxyCoreKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           },
           {
             "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AuthResponsePayload",
+        "printedName": "AuthResponsePayload",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "sdkProof",
+            "printedName": "sdkProof",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit19AuthResponsePayloadV8sdkProofSSvp",
+            "mangledName": "$s12ProxyCoreKit19AuthResponsePayloadV8sdkProofSSvp",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit19AuthResponsePayloadV8sdkProofSSvg",
+                "mangledName": "$s12ProxyCoreKit19AuthResponsePayloadV8sdkProofSSvg",
+                "moduleName": "ProxyCoreKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(sdkProof:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AuthResponsePayload",
+                "printedName": "ProxyCoreKit.AuthResponsePayload",
+                "usr": "s:12ProxyCoreKit19AuthResponsePayloadV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ProxyCoreKit19AuthResponsePayloadV8sdkProofACSS_tcfc",
+            "mangledName": "$s12ProxyCoreKit19AuthResponsePayloadV8sdkProofACSS_tcfc",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AuthResponsePayload",
+                "printedName": "ProxyCoreKit.AuthResponsePayload",
+                "usr": "s:12ProxyCoreKit19AuthResponsePayloadV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ProxyCoreKit19AuthResponsePayloadV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s12ProxyCoreKit19AuthResponsePayloadV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "ProxyCoreKit",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ProxyCoreKit19AuthResponsePayloadV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s12ProxyCoreKit19AuthResponsePayloadV6encode2toys7Encoder_p_tKF",
+            "moduleName": "ProxyCoreKit",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AuthResponsePayload",
+                "printedName": "ProxyCoreKit.AuthResponsePayload",
+                "usr": "s:12ProxyCoreKit19AuthResponsePayloadV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AuthResponsePayload",
+                "printedName": "ProxyCoreKit.AuthResponsePayload",
+                "usr": "s:12ProxyCoreKit19AuthResponsePayloadV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ProxyCoreKit19AuthResponsePayloadV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s12ProxyCoreKit19AuthResponsePayloadV2eeoiySbAC_ACtFZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12ProxyCoreKit19AuthResponsePayloadV",
+        "mangledName": "$s12ProxyCoreKit19AuthResponsePayloadV",
+        "moduleName": "ProxyCoreKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           },
           {
             "kind": "Conformance",
@@ -918,6 +1461,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -932,13 +1482,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
@@ -950,13 +1493,6 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -1329,6 +1865,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -1343,13 +1886,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
@@ -1361,13 +1897,6 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -2381,6 +2910,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
             "name": "Encodable",
             "printedName": "Encodable",
             "usr": "s:SE",
@@ -2421,20 +2957,6 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Decodable",
-            "printedName": "Decodable",
-            "usr": "s:Se",
-            "mangledName": "$sSe"
           }
         ]
       },
@@ -3099,6 +3621,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
             "name": "Encodable",
             "printedName": "Encodable",
             "usr": "s:SE",
@@ -3139,20 +3668,6 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Decodable",
-            "printedName": "Decodable",
-            "usr": "s:Se",
-            "mangledName": "$sSe"
           }
         ]
       },
@@ -3325,6 +3840,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -3339,24 +3861,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -3505,6 +4013,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -3519,24 +4034,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -3811,6 +4312,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -3825,24 +4333,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Sendable",
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -3961,13 +4455,6 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -4044,7 +4531,7 @@
           {
             "kind": "Function",
             "name": "start",
-            "printedName": "start(appName:appVersion:enableShakeInspector:)",
+            "printedName": "start(appName:appVersion:enableShakeInspector:interceptAllSessions:redaction:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -4078,11 +4565,25 @@
                 "printedName": "Swift.Bool",
                 "hasDefaultArg": true,
                 "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RedactionPolicy",
+                "printedName": "ProxyCoreKit.RedactionPolicy",
+                "hasDefaultArg": true,
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV"
               }
             ],
             "declKind": "Func",
-            "usr": "s:12ProxyCoreKit0aB0C5start7appName0E7Version20enableShakeInspectorySS_SSSgSbtFZ",
-            "mangledName": "$s12ProxyCoreKit0aB0C5start7appName0E7Version20enableShakeInspectorySS_SSSgSbtFZ",
+            "usr": "s:12ProxyCoreKit0aB0C5start7appName0E7Version20enableShakeInspector20interceptAllSessions9redactionySS_SSSgS2bAA15RedactionPolicyVtFZ",
+            "mangledName": "$s12ProxyCoreKit0aB0C5start7appName0E7Version20enableShakeInspector20interceptAllSessions9redactionySS_SSSgS2bAA15RedactionPolicyVtFZ",
             "moduleName": "ProxyCoreKit",
             "static": true,
             "declAttributes": [
@@ -4255,6 +4756,29 @@
             "declAttributes": [
               "Final",
               "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "unpair",
+            "printedName": "unpair()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ProxyCoreKit0aB0C6unpairyyFZ",
+            "mangledName": "$s12ProxyCoreKit0aB0C6unpairyyFZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           },
@@ -4653,9 +5177,144 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "isPaired",
+            "printedName": "isPaired",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit0aB0C8isPairedSbvp",
+            "mangledName": "$s12ProxyCoreKit0aB0C8isPairedSbvp",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit0aB0C8isPairedSbvg",
+                "mangledName": "$s12ProxyCoreKit0aB0C8isPairedSbvg",
+                "moduleName": "ProxyCoreKit",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInterceptionActive",
+            "printedName": "isInterceptionActive",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit0aB0C20isInterceptionActiveSbvp",
+            "mangledName": "$s12ProxyCoreKit0aB0C20isInterceptionActiveSbvp",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit0aB0C20isInterceptionActiveSbvg",
+                "mangledName": "$s12ProxyCoreKit0aB0C20isInterceptionActiveSbvg",
+                "moduleName": "ProxyCoreKit",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "redactionPolicy",
+            "printedName": "redactionPolicy",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RedactionPolicy",
+                "printedName": "ProxyCoreKit.RedactionPolicy",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit0aB0C15redactionPolicyAA09RedactionE0Vvp",
+            "mangledName": "$s12ProxyCoreKit0aB0C15redactionPolicyAA09RedactionE0Vvp",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RedactionPolicy",
+                    "printedName": "ProxyCoreKit.RedactionPolicy",
+                    "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit0aB0C15redactionPolicyAA09RedactionE0Vvg",
+                "mangledName": "$s12ProxyCoreKit0aB0C15redactionPolicyAA09RedactionE0Vvg",
+                "moduleName": "ProxyCoreKit",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Function",
             "name": "start",
-            "printedName": "start(appName:appVersion:enableShakeInspector:)",
+            "printedName": "start(appName:appVersion:enableShakeInspector:interceptAllSessions:redaction:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -4698,11 +5357,25 @@
                 "printedName": "Swift.Bool",
                 "hasDefaultArg": true,
                 "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RedactionPolicy",
+                "printedName": "ProxyCoreKit.RedactionPolicy",
+                "hasDefaultArg": true,
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV"
               }
             ],
             "declKind": "Func",
-            "usr": "s:12ProxyCoreKit0aB0C5start7appName0E7Version20enableShakeInspectorySSSg_AHSbtF",
-            "mangledName": "$s12ProxyCoreKit0aB0C5start7appName0E7Version20enableShakeInspectorySSSg_AHSbtF",
+            "usr": "s:12ProxyCoreKit0aB0C5start7appName0E7Version20enableShakeInspector20interceptAllSessions9redactionySSSg_AJS2bAA15RedactionPolicyVtF",
+            "mangledName": "$s12ProxyCoreKit0aB0C5start7appName0E7Version20enableShakeInspector20interceptAllSessions9redactionySSSg_AJS2bAA15RedactionPolicyVtF",
             "moduleName": "ProxyCoreKit",
             "declAttributes": [
               "Final",
@@ -4869,6 +5542,28 @@
             "declKind": "Func",
             "usr": "s:12ProxyCoreKit0aB0C15connectManually9urlStringySS_tF",
             "mangledName": "$s12ProxyCoreKit0aB0C15connectManually9urlStringySS_tF",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "unpair",
+            "printedName": "unpair()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ProxyCoreKit0aB0C6unpairyyF",
+            "mangledName": "$s12ProxyCoreKit0aB0C6unpairyyF",
             "moduleName": "ProxyCoreKit",
             "declAttributes": [
               "Final",
@@ -5207,13 +5902,6 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -5425,24 +6113,10 @@
         "conformances": [
           {
             "kind": "Conformance",
-            "name": "_KeyValueCodingAndObserving",
-            "printedName": "_KeyValueCodingAndObserving",
-            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
-            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "_KeyValueCodingAndObservingPublishing",
-            "printedName": "_KeyValueCodingAndObservingPublishing",
-            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
-            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CVarArg",
-            "printedName": "CVarArg",
-            "usr": "s:s7CVarArgP",
-            "mangledName": "$ss7CVarArgP"
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           },
           {
             "kind": "Conformance",
@@ -5453,17 +6127,10 @@
           },
           {
             "kind": "Conformance",
-            "name": "CustomDebugStringConvertible",
-            "printedName": "CustomDebugStringConvertible",
-            "usr": "s:s28CustomDebugStringConvertibleP",
-            "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "CustomStringConvertible",
-            "printedName": "CustomStringConvertible",
-            "usr": "s:s23CustomStringConvertibleP",
-            "mangledName": "$ss23CustomStringConvertibleP"
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -5474,13 +6141,6 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -5488,17 +6148,38 @@
           },
           {
             "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
           },
           {
             "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
       },
@@ -5763,13 +6444,6 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -5832,7 +6506,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(deviceProvider:onRulesReceived:onStatusChanged:)",
+            "printedName": "init(deviceProvider:pairingKeyProvider:handshakeTimeout:onRulesReceived:onStatusChanged:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -5857,6 +6531,48 @@
                     "printedName": "()"
                   }
                 ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> Swift.String?)?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Swift.String?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "hasDefaultArg": true,
+                "usr": "s:Sd"
               },
               {
                 "kind": "TypeFunc",
@@ -5913,8 +6629,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:12ProxyCoreKit15WebSocketClientC14deviceProvider15onRulesReceived0I13StatusChangedAcA10DeviceInfoVyYbc_ySayAA12MapLocalRuleVGYbcySSYbcSgtcfc",
-            "mangledName": "$s12ProxyCoreKit15WebSocketClientC14deviceProvider15onRulesReceived0I13StatusChangedAcA10DeviceInfoVyYbc_ySayAA12MapLocalRuleVGYbcySSYbcSgtcfc",
+            "usr": "s:12ProxyCoreKit15WebSocketClientC14deviceProvider010pairingKeyH016handshakeTimeout15onRulesReceived0M13StatusChangedAcA10DeviceInfoVyYbc_SSSgyYbcSgSdySayAA12MapLocalRuleVGYbcySSYbcSgtcfc",
+            "mangledName": "$s12ProxyCoreKit15WebSocketClientC14deviceProvider010pairingKeyH016handshakeTimeout15onRulesReceived0M13StatusChangedAcA10DeviceInfoVyYbc_SSSgyYbcSgSdySayAA12MapLocalRuleVGYbcySSYbcSgtcfc",
             "moduleName": "ProxyCoreKit",
             "declAttributes": [
               "AccessControl"
@@ -6075,13 +6791,6 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -6830,577 +7539,1406 @@
             "mangledName": "$ss8SendableP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProxyCoreKit"
+      },
+      {
+        "kind": "Import",
+        "name": "ObjectiveC",
+        "printedName": "ObjectiveC",
+        "declKind": "Import",
+        "moduleName": "ProxyCoreKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProxyCoreKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "RedactionPolicy",
+        "printedName": "RedactionPolicy",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "placeholder",
+            "printedName": "placeholder",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV11placeholderSSvpZ",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV11placeholderSSvpZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV11placeholderSSvgZ",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV11placeholderSSvgZ",
+                "moduleName": "ProxyCoreKit",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "headerNames",
+            "printedName": "headerNames",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV11headerNamesShySSGvp",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV11headerNamesShySSGvp",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV11headerNamesShySSGvg",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV11headerNamesShySSGvg",
+                "moduleName": "ProxyCoreKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV11headerNamesShySSGvs",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV11headerNamesShySSGvs",
+                "moduleName": "ProxyCoreKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV11headerNamesShySSGvM",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV11headerNamesShySSGvM",
+                "moduleName": "ProxyCoreKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "keys",
+            "printedName": "keys",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV4keysShySSGvp",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV4keysShySSGvp",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV4keysShySSGvg",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV4keysShySSGvg",
+                "moduleName": "ProxyCoreKit",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV4keysShySSGvs",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV4keysShySSGvs",
+                "moduleName": "ProxyCoreKit",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV4keysShySSGvM",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV4keysShySSGvM",
+                "moduleName": "ProxyCoreKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(headerNames:keys:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RedactionPolicy",
+                "printedName": "ProxyCoreKit.RedactionPolicy",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV11headerNames4keysACShySSG_AFtcfc",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV11headerNames4keysACShySSG_AFtcfc",
+            "moduleName": "ProxyCoreKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "defaultHeaderNames",
+            "printedName": "defaultHeaderNames",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV18defaultHeaderNamesShySSGvpZ",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV18defaultHeaderNamesShySSGvpZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV18defaultHeaderNamesShySSGvgZ",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV18defaultHeaderNamesShySSGvgZ",
+                "moduleName": "ProxyCoreKit",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "defaultKeys",
+            "printedName": "defaultKeys",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV11defaultKeysShySSGvpZ",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV11defaultKeysShySSGvpZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV11defaultKeysShySSGvgZ",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV11defaultKeysShySSGvgZ",
+                "moduleName": "ProxyCoreKit",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "default",
+            "printedName": "default",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RedactionPolicy",
+                "printedName": "ProxyCoreKit.RedactionPolicy",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV7defaultACvpZ",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV7defaultACvpZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RedactionPolicy",
+                    "printedName": "ProxyCoreKit.RedactionPolicy",
+                    "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV7defaultACvgZ",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV7defaultACvgZ",
+                "moduleName": "ProxyCoreKit",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "none",
+            "printedName": "none",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RedactionPolicy",
+                "printedName": "ProxyCoreKit.RedactionPolicy",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV4noneACvpZ",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV4noneACvpZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RedactionPolicy",
+                    "printedName": "ProxyCoreKit.RedactionPolicy",
+                    "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV4noneACvgZ",
+                "mangledName": "$s12ProxyCoreKit15RedactionPolicyV4noneACvgZ",
+                "moduleName": "ProxyCoreKit",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "default",
+            "printedName": "default(addingHeaderNames:keys:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RedactionPolicy",
+                "printedName": "ProxyCoreKit.RedactionPolicy",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sh"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV7default17addingHeaderNames4keysACShySSG_AGtFZ",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV7default17addingHeaderNames4keysACShySSG_AGtFZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RedactionPolicy",
+                "printedName": "ProxyCoreKit.RedactionPolicy",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RedactionPolicy",
+                "printedName": "ProxyCoreKit.RedactionPolicy",
+                "usr": "s:12ProxyCoreKit15RedactionPolicyV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ProxyCoreKit15RedactionPolicyV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s12ProxyCoreKit15RedactionPolicyV2eeoiySbAC_ACtFZ",
+            "moduleName": "ProxyCoreKit",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12ProxyCoreKit15RedactionPolicyV",
+        "mangledName": "$s12ProxyCoreKit15RedactionPolicyV",
+        "moduleName": "ProxyCoreKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CryptoKit",
+        "printedName": "CryptoKit",
+        "declKind": "Import",
+        "moduleName": "ProxyCoreKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ProxyCoreKit"
       }
     ],
     "json_format_version": 8
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
       "offset": 102,
       "length": 14,
       "value": "\"DEVICE_HELLO\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
       "offset": 141,
       "length": 15,
       "value": "\"FLOW_CAPTURED\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
       "offset": 181,
       "length": 15,
       "value": "\"HANDOFF_FOCUS\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
       "offset": 218,
       "length": 12,
       "value": "\"SYNC_RULES\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
       "offset": 252,
       "length": 11,
       "value": "\"HEARTBEAT\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
       "offset": 279,
       "length": 5,
       "value": "\"ACK\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
-      "offset": 375,
+      "offset": 310,
+      "length": 16,
+      "value": "\"AUTH_CHALLENGE\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 351,
+      "length": 15,
+      "value": "\"AUTH_RESPONSE\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 457,
       "length": 12,
       "value": "\"rules.sync\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
-      "offset": 753,
+      "offset": 1433,
       "length": 5,
       "value": "\"ios\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
-      "offset": 2160,
+      "offset": 2840,
       "length": 9,
       "value": "\"ios-sdk\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "BooleanLiteral",
-      "offset": 2449,
+      "offset": 3129,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "StringLiteral",
-      "offset": 5281,
+      "offset": 5961,
       "length": 5,
       "value": "\"ANY\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 5437,
+      "offset": 6117,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 7162,
+      "offset": 7842,
       "length": 4,
       "value": "1000"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 7501,
+      "offset": 8181,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 7505,
+      "offset": 8185,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "IntegerLiteral",
-      "offset": 7512,
+      "offset": 8192,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Models.swift",
       "kind": "Array",
-      "offset": 7577,
+      "offset": 8257,
       "length": 168,
       "value": "[\"image\/\", \"video\/\", \"audio\/\", \"font\/\", \"application\/octet-stream\", \"application\/zip\", \"application\/pdf\"]"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "IntegerLiteral",
-      "offset": 350,
+      "offset": 579,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "Array",
-      "offset": 398,
+      "offset": 627,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "Array",
-      "offset": 441,
+      "offset": 670,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "StringLiteral",
-      "offset": 547,
+      "offset": 762,
       "length": 28,
       "value": "\"com.proxycore.manualHubURL\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 604,
+      "offset": 819,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 643,
+      "offset": 858,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "Dictionary",
-      "offset": 812,
+      "offset": 1027,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "Dictionary",
-      "offset": 886,
+      "offset": 1101,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 1216,
+      "offset": 1142,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2014,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
       "kind": "BooleanLiteral",
-      "offset": 6349,
+      "offset": 2057,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCoreURLProtocol.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8256,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 8299,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCoreURLProtocol.swift",
       "kind": "StringLiteral",
-      "offset": 327,
+      "offset": 317,
       "length": 21,
       "value": "\"X-ProxyCore-Handled\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCoreURLProtocol.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCoreURLProtocol.swift",
       "kind": "BooleanLiteral",
-      "offset": 673,
+      "offset": 663,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCoreURLProtocol.swift",
-      "kind": "Array",
-      "offset": 926,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCoreURLProtocol.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCoreURLProtocol.swift",
       "kind": "StringLiteral",
-      "offset": 1031,
+      "offset": 939,
       "length": 36,
       "value": "\"com.proxycore.passthrough.delegate\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCoreURLProtocol.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/ProxyCoreURLProtocol.swift",
       "kind": "Dictionary",
-      "offset": 12841,
+      "offset": 13487,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/DesktopDiscovery.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/DesktopDiscovery.swift",
       "kind": "StringLiteral",
-      "offset": 272,
+      "offset": 262,
       "length": 17,
       "value": "\"_proxycore._tcp\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/DesktopDiscovery.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/DesktopDiscovery.swift",
       "kind": "IntegerLiteral",
-      "offset": 336,
+      "offset": 326,
       "length": 4,
       "value": "8081"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/DesktopDiscovery.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/DesktopDiscovery.swift",
       "kind": "StringLiteral",
-      "offset": 419,
+      "offset": 409,
       "length": 33,
       "value": "\"com.company.proxycore.discovery\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 1368,
+      "offset": 2021,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
       "kind": "BooleanLiteral",
-      "offset": 1415,
+      "offset": 2068,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
       "kind": "IntegerLiteral",
-      "offset": 1456,
+      "offset": 2109,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
       "kind": "Array",
-      "offset": 1504,
+      "offset": 2157,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
       "kind": "IntegerLiteral",
-      "offset": 1538,
+      "offset": 2191,
       "length": 3,
       "value": "200"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/ShakeDetector.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/WebSocketClient.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2903,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/ShakeDetector.swift",
       "kind": "BooleanLiteral",
-      "offset": 198,
+      "offset": 189,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 286,
+      "offset": 276,
       "length": 5,
       "value": "\"All\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 310,
+      "offset": 300,
       "length": 8,
       "value": "\"Errors\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 337,
+      "offset": 327,
       "length": 8,
       "value": "\"Mocked\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 361,
+      "offset": 351,
       "length": 5,
       "value": "\"GET\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 383,
+      "offset": 373,
       "length": 6,
       "value": "\"POST\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 1058,
+      "offset": 1048,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 1166,
+      "offset": 1156,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1470,
+      "offset": 1460,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1524,
+      "offset": 1514,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1821,
+      "offset": 1811,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1879,
+      "offset": 1869,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 1929,
+      "offset": 1919,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 22898,
+      "offset": 22888,
       "length": 10,
       "value": "\"Overview\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 22928,
+      "offset": 22918,
       "length": 9,
       "value": "\"Request\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 22958,
+      "offset": 22948,
       "length": 10,
       "value": "\"Response\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 23210,
+      "offset": 23200,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 23260,
+      "offset": 23250,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 23310,
+      "offset": 23300,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 28142,
+      "offset": 28132,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "Array",
-      "offset": 36796,
+      "offset": 36786,
       "length": 124,
       "value": "[\"authorization\", \"cookie\", \"set-cookie\", \"x-api-key\", \"proxy-authorization\"]"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 37059,
+      "offset": 37049,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 37105,
+      "offset": 37095,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 37146,
+      "offset": 37136,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 44534,
+      "offset": 44524,
       "length": 8,
       "value": "\"Pretty\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 44558,
+      "offset": 44548,
       "length": 5,
       "value": "\"Raw\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 44691,
+      "offset": 44681,
       "length": 7,
       "value": "100000"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 44902,
+      "offset": 44892,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "BooleanLiteral",
-      "offset": 44946,
+      "offset": 44936,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "IntegerLiteral",
-      "offset": 51197,
+      "offset": 51187,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 53892,
+      "offset": 53882,
       "length": 13,
       "value": "\"en_US_POSIX\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 53931,
+      "offset": 53921,
       "length": 25,
       "value": "\"yyyy-MM-dd HH:mm:ss.SSS\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 54117,
+      "offset": 54107,
       "length": 13,
       "value": "\"en_US_POSIX\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/InspectorSheetView.swift",
       "kind": "StringLiteral",
-      "offset": 54156,
+      "offset": 54146,
       "length": 10,
       "value": "\"HH:mm:ss\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "IntegerLiteral",
-      "offset": 12326,
+      "offset": 12335,
       "length": 2,
       "value": "20"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 15098,
+      "offset": 15107,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 15324,
+      "offset": 15333,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "StringLiteral",
-      "offset": 18806,
+      "offset": 18815,
       "length": 26,
       "value": "\"com.proxycore.qr.session\""
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 19150,
+      "offset": 19159,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 19184,
+      "offset": 19193,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/nguyenhoanganh\/Downloads\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Inspector\/QRScannerView.swift",
       "kind": "BooleanLiteral",
-      "offset": 19225,
+      "offset": 19234,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/SessionConfigurationInjector.swift",
+      "kind": "BooleanLiteral",
+      "offset": 762,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Redaction.swift",
+      "kind": "StringLiteral",
+      "offset": 279,
+      "length": 12,
+      "value": "\"<redacted>\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Redaction.swift",
+      "kind": "Array",
+      "offset": 781,
+      "length": 201,
+      "value": "[\"authorization\", \"proxy-authorization\", \"cookie\", \"set-cookie\", \"x-api-key\", \"x-auth-token\", \"x-access-token\", \"x-refresh-token\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Redaction.swift",
+      "kind": "Array",
+      "offset": 1033,
+      "length": 309,
+      "value": "[\"password\", \"passcode\", \"pin\", \"otp\", \"token\", \"access_token\", \"accesstoken\", \"refresh_token\", \"refreshtoken\", \"id_token\", \"idtoken\", \"client_secret\", \"secret\", \"api_key\", \"apikey\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Redaction.swift",
+      "kind": "Array",
+      "offset": 1634,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Redaction.swift",
+      "kind": "Array",
+      "offset": 1644,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Redaction.swift",
+      "kind": "Array",
+      "offset": 1799,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/Redaction.swift",
+      "kind": "Array",
+      "offset": 1833,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/HubPairing.swift",
+      "kind": "StringLiteral",
+      "offset": 595,
+      "length": 4,
+      "value": "\"pk\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/HubPairing.swift",
+      "kind": "StringLiteral",
+      "offset": 638,
+      "length": 8,
+      "value": "\"cnonce\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/HubPairing.swift",
+      "kind": "StringLiteral",
+      "offset": 676,
+      "length": 29,
+      "value": "\"com.proxycore.hubPairingKey\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/HubPairing.swift",
+      "kind": "StringLiteral",
+      "offset": 741,
+      "length": 15,
+      "value": "\"proxycore-hub\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/proxycore-internal\/proxycore-internal\/mobile-sdk\/ios\/ProxyCoreKit\/Sources\/ProxyCoreKit\/HubPairing.swift",
+      "kind": "StringLiteral",
+      "offset": 791,
+      "length": 15,
+      "value": "\"proxycore-sdk\""
     }
   ]
 }

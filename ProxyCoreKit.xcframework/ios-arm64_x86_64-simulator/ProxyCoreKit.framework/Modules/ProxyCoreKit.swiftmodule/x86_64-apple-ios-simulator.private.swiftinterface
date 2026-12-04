@@ -1,11 +1,13 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.3.1 (swiftlang-6.3.1.1.2 clang-2100.0.123.102)
-// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 6 -O -enable-experimental-feature DebugDescriptionMacro -module-name ProxyCoreKit
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.1
+// swift-compiler-version: Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 6 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -module-name ProxyCoreKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
 import AVFoundation
 import CoreFoundation
+import CryptoKit
 import Foundation
 import Network
+import ObjectiveC
 @_exported import ProxyCoreKit
 import Swift
 import SwiftUI
@@ -20,12 +22,29 @@ public enum ProxyCoreEventType : Swift.String, Swift.Codable, Swift.Sendable {
   case syncRules
   case heartbeat
   case ack
+  case authChallenge
+  case authResponse
   case aliasRulesSync
   public init?(rawValue: Swift.String)
   public typealias RawValue = Swift.String
   public var rawValue: Swift.String {
     get
   }
+}
+public struct AuthChallengePayload : Swift.Codable, Swift.Sendable, Swift.Equatable {
+  public let hubNonce: Swift.String
+  public let hubProof: Swift.String
+  public init(hubNonce: Swift.String, hubProof: Swift.String)
+  public static func == (a: ProxyCoreKit.AuthChallengePayload, b: ProxyCoreKit.AuthChallengePayload) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct AuthResponsePayload : Swift.Codable, Swift.Sendable, Swift.Equatable {
+  public let sdkProof: Swift.String
+  public init(sdkProof: Swift.String)
+  public static func == (a: ProxyCoreKit.AuthResponsePayload, b: ProxyCoreKit.AuthResponsePayload) -> Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
 }
 public struct DeviceInfo : Swift.Codable, Swift.Sendable, Swift.Equatable {
   public let id: Swift.String
@@ -120,7 +139,7 @@ public enum BodySanitizer : Swift.Sendable {
 }
 @_hasMissingDesignatedInitializers final public class ProxyCore : @unchecked Swift.Sendable {
   public static let shared: ProxyCoreKit.ProxyCore
-  public static func start(appName: Swift.String, appVersion: Swift.String? = nil, enableShakeInspector: Swift.Bool = true)
+  public static func start(appName: Swift.String, appVersion: Swift.String? = nil, enableShakeInspector: Swift.Bool = true, interceptAllSessions: Swift.Bool = true, redaction: ProxyCoreKit.RedactionPolicy = .default)
   public static func configure(sessionConfiguration: Foundation.URLSessionConfiguration)
   public static func connectManually(wsURL: Foundation.URL)
   public static func connectManually(urlString: Swift.String)
@@ -128,6 +147,7 @@ public enum BodySanitizer : Swift.Sendable {
   public static func connectToHub(rawInput: Swift.String) -> Foundation.URL?
   public static func resetToAutoDiscovery()
   public static func stop()
+  public static func unpair()
   public static func normalizeWebSocketURL(_ raw: Swift.String) -> Foundation.URL?
   final public var deviceInfo: ProxyCoreKit.DeviceInfo {
     get
@@ -150,14 +170,24 @@ public enum BodySanitizer : Swift.Sendable {
   final public var connectionStatus: Swift.String {
     get
   }
-  final public func start(appName: Swift.String? = nil, appVersion: Swift.String? = nil, enableShakeInspector: Swift.Bool = true)
+  final public var isPaired: Swift.Bool {
+    get
+  }
+  final public var isInterceptionActive: Swift.Bool {
+    get
+  }
+  final public var redactionPolicy: ProxyCoreKit.RedactionPolicy {
+    get
+  }
+  final public func start(appName: Swift.String? = nil, appVersion: Swift.String? = nil, enableShakeInspector: Swift.Bool = true, interceptAllSessions: Swift.Bool = true, redaction: ProxyCoreKit.RedactionPolicy = .default)
   final public func stop()
   final public func configure(sessionConfiguration: Foundation.URLSessionConfiguration)
   @discardableResult
   final public func connectToHub(rawInput: Swift.String) -> Foundation.URL?
   final public func resetToAutoDiscovery()
-  final public func connectManually(wsURL: Foundation.URL)
+  final public func connectManually(wsURL rawURL: Foundation.URL)
   final public func connectManually(urlString: Swift.String)
+  final public func unpair()
   final public func recordFlow(_ flow: ProxyCoreKit.TrafficFlow)
   final public func sendFlowToDesktop(_ flow: ProxyCoreKit.TrafficFlow)
   final public func clearLocalFlows()
@@ -192,7 +222,7 @@ final public class WebSocketClient : @unchecked Swift.Sendable {
   final public var statusDescription: Swift.String {
     get
   }
-  public init(deviceProvider: @escaping @Sendable () -> ProxyCoreKit.DeviceInfo, onRulesReceived: @escaping @Sendable ([ProxyCoreKit.MapLocalRule]) -> Swift.Void, onStatusChanged: (@Sendable (Swift.String) -> Swift.Void)? = nil)
+  public init(deviceProvider: @escaping @Sendable () -> ProxyCoreKit.DeviceInfo, pairingKeyProvider: (@Sendable () -> Swift.String?)? = nil, handshakeTimeout: Foundation.TimeInterval = 10, onRulesReceived: @escaping @Sendable ([ProxyCoreKit.MapLocalRule]) -> Swift.Void, onStatusChanged: (@Sendable (Swift.String) -> Swift.Void)? = nil)
   @objc deinit
   final public func connect(to url: Foundation.URL)
   final public func disconnect()
@@ -233,6 +263,18 @@ final public class WebSocketClient : @unchecked Swift.Sendable {
     get
   }
   public typealias Body = @_opaqueReturnTypeOf("$s12ProxyCoreKit18QRScannerSheetViewV4bodyQrvp", 0) __
+}
+public struct RedactionPolicy : Swift.Sendable, Swift.Equatable {
+  public static let placeholder: Swift.String
+  public var headerNames: Swift.Set<Swift.String>
+  public var keys: Swift.Set<Swift.String>
+  public init(headerNames: Swift.Set<Swift.String>, keys: Swift.Set<Swift.String>)
+  public static let defaultHeaderNames: Swift.Set<Swift.String>
+  public static let defaultKeys: Swift.Set<Swift.String>
+  public static let `default`: ProxyCoreKit.RedactionPolicy
+  public static let none: ProxyCoreKit.RedactionPolicy
+  public static func `default`(addingHeaderNames extraHeaders: Swift.Set<Swift.String> = [], keys extraKeys: Swift.Set<Swift.String> = []) -> ProxyCoreKit.RedactionPolicy
+  public static func == (a: ProxyCoreKit.RedactionPolicy, b: ProxyCoreKit.RedactionPolicy) -> Swift.Bool
 }
 extension ProxyCoreKit.ProxyCoreEventType : Swift.Equatable {}
 extension ProxyCoreKit.ProxyCoreEventType : Swift.Hashable {}
